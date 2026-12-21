@@ -1,0 +1,45 @@
+{
+  "name": "gloom-siebly-crypto",
+  "version": "0.1.0",
+  "description": "Crypto prices, order books and perpetual funding rates for Gloomberb across 10 exchanges, powered by the Siebly TypeScript SDKs",
+  "type": "module",
+  "main": "index.tsx",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harbourlark/gloom-siebly-crypto"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "peerDependencies": {
+    "gloomberb": ">=0.20.0",
+    "react": ">=19"
+  },
+  "peerDependenciesMeta": {
+    "gloomberb": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@siebly/htx-api": "^1.1.0",
+    "@siebly/hyperliquid-api": "^1.0.5",
+    "@siebly/kraken-api": "^1.2.0",
+    "binance": "^3.7.0",
+    "bitget-api": "^3.3.0",
+    "bybit-api": "^4.9.0",
+    "coinbase-api": "^1.4.0",
+    "gateio-api": "^1.7.0",
+    "kucoin-api": "^2.7.0",
+    "okx-api": "^3.2.11"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.2",
+    "@types/react": "^19.2.7",
+    "typescript": "^5.9.3"
+  }
+}

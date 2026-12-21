@@ -1,0 +1,30 @@
+{
+  "id": "siebly-crypto",
+  "name": "Siebly Crypto",
+  "tagline": "Crypto perpetual prices, order books and funding rates across 10 exchanges",
+  "description": "Keyless live crypto market data for Gloomberb through the Siebly TypeScript SDKs: perpetual futures prices, order books and funding rates from Binance, Bybit, OKX, Bitget, Gate.io, KuCoin, Coinbase, Kraken, HTX and Hyperliquid. Adds a crypto quote provider, three panes, headless gloom fn reports, and an optional read-only broker profile that reads API keys from environment variables.",
+  "categories": ["data", "crypto", "market-data", "broker"],
+  "targets": ["cli", "tui"],
+  "hosts": [
+    "fapi.binance.com",
+    "api.bybit.com",
+    "www.okx.com",
+    "api.bitget.com",
+    "api.gateio.ws",
+    "api-futures.kucoin.com",
+    "api.coinbase.com",
+    "futures.kraken.com",
+    "api.hbdm.com",
+    "api.hyperliquid.xyz"
+  ],
+  "contributes": {
+    "panes": ["siebly-crypto-prices", "siebly-crypto-book", "siebly-crypto-funding"],
+    "shortcuts": [
+      { "code": "CXPX", "name": "Siebly Crypto Prices", "description": "Live perpetual futures prices across 10 crypto exchanges." },
+      { "code": "CXBK", "name": "Siebly Crypto Order Books", "description": "BTC perpetual order books across 10 crypto exchanges." },
+      { "code": "CXFR", "name": "Siebly Crypto Funding", "description": "Perpetual funding rates across 10 crypto exchanges." }
+    ],
+    "broker": true
+  },
+  "minGloom": "0.20.0"
+}
