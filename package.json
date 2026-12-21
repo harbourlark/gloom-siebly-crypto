@@ -5,6 +5,7 @@
   "type": "module",
   "main": "index.tsx",
   "license": "MIT",
+  "homepage": "https://docs.siebly.com/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/harbourlark/gloom-siebly-crypto"

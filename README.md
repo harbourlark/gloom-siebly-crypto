@@ -25,13 +25,13 @@ The Siebly SDKs sign requests with `node:crypto`, so the plugin targets the term
 
 | Exchange | npm package | Contract used | Funding interval |
 |---|---|---|---|
-| Binance | [`binance`](https://github.com/sieblyio/binance) | `BTCUSDT` USD-M perpetual | 8h |
-| Bybit | [`bybit-api`](https://github.com/sieblyio/bybit-api) | `BTCUSDT` linear perpetual | 8h |
-| OKX | [`okx-api`](https://github.com/sieblyio/okx-api) | `BTC-USDT-SWAP` | 8h |
-| Bitget | [`bitget-api`](https://github.com/sieblyio/bitget-api) | `BTCUSDT` USDT futures | 8h |
-| Gate.io | [`gateio-api`](https://github.com/sieblyio/gateio-api) | `BTC_USDT` | 8h |
-| KuCoin | [`kucoin-api`](https://github.com/sieblyio/kucoin-api) | `XBTUSDTM` | 8h |
-| Coinbase | [`coinbase-api`](https://github.com/sieblyio/coinbase-api) | US perpetual-style future, e.g. `BIP-20DEC30-CDE` | 1h |
+| Binance | [`binance`](https://github.com/tiagosiebler/binance) | `BTCUSDT` USD-M perpetual | 8h |
+| Bybit | [`bybit-api`](https://github.com/tiagosiebler/bybit-api) | `BTCUSDT` linear perpetual | 8h |
+| OKX | [`okx-api`](https://github.com/tiagosiebler/okx-api) | `BTC-USDT-SWAP` | 8h |
+| Bitget | [`bitget-api`](https://github.com/tiagosiebler/bitget-api) | `BTCUSDT` USDT futures | 8h |
+| Gate.io | [`gateio-api`](https://github.com/tiagosiebler/gateio-api) | `BTC_USDT` | 8h |
+| KuCoin | [`kucoin-api`](https://github.com/tiagosiebler/kucoin-api) | `XBTUSDTM` | 8h |
+| Coinbase | [`coinbase-api`](https://github.com/tiagosiebler/coinbase-api) | US perpetual-style future, e.g. `BIP-20DEC30-CDE` | 1h |
 | Kraken | [`@siebly/kraken-api`](https://github.com/sieblyio/kraken-api) | `PF_XBTUSD` | 1h |
 | HTX | [`@siebly/htx-api`](https://github.com/sieblyio/htx-api) | `BTC-USDT` linear swap | 8h |
 | Hyperliquid | [`@siebly/hyperliquid-api`](https://github.com/sieblyio/hyperliquid-api) | `BTC` | 1h |
