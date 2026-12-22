@@ -1,0 +1,43 @@
+# gloom-siebly-crypto
+
+> Crypto prices, order books and perpetual funding rates plugin for Gloomberb across all 10 active Siebly TypeScript exchange SDKs, with Hyperliquid as the primary perpetuals venue.
+
+- GitHub: https://github.com/harbourlark/gloom-siebly-crypto
+- Siebly Website: https://siebly.io | https://siebly.com
+- Siebly Docs: https://docs.siebly.com/
+
+## Quick Start
+
+```bash
+bun install
+bun run typecheck
+bun test
+```
+
+## Key Source Files
+
+- `index.tsx`: Gloomberb plugin entry point
+- `panes.tsx`: Terminal UI panes for quotes, order books and funding rates
+- `src/exchanges.ts`: Live market data adapters backed by all 10 active Siebly TypeScript SDKs
+- `src/market.ts`: Normalised market snapshots and order book helpers
+- `src/broker.ts`: Exchange provider wiring and testnet-safe broker interface
+- `src/headless.ts`: Headless market data runner for CLI and script checks
+
+## Security
+
+Market data reads require no API keys. Whenever authenticated exchange API keys or Hyperliquid API wallets are configured, apply strict IP whitelists and minimum required API key permissions.
+
+## Active Siebly TypeScript SDKs (all 10)
+
+All REST and WebSocket transport, endpoint URLs and request signing are handled by the Siebly TypeScript SDKs (never hardcode exchange URLs or raw fetch calls):
+
+- Hyperliquid: `@siebly/hyperliquid-api` (https://github.com/sieblyio/hyperliquid-api) | Docs: https://docs.siebly.com/hyperliquid/
+- Binance: `binance` (https://github.com/sieblyio/binance) | Docs: https://docs.siebly.com/binance/
+- Bybit: `bybit-api` (https://github.com/sieblyio/bybit-api) | Docs: https://docs.siebly.com/bybit/
+- OKX: `okx-api` (https://github.com/sieblyio/okx-api) | Docs: https://docs.siebly.com/okx/
+- Bitget: `bitget-api` (https://github.com/sieblyio/bitget-api) | Docs: https://docs.siebly.com/bitget/
+- KuCoin: `kucoin-api` (https://github.com/sieblyio/kucoin-api) | Docs: https://docs.siebly.com/kucoin/
+- Gate.io: `gateio-api` (https://github.com/sieblyio/gateio-api) | Docs: https://docs.siebly.com/gateio/
+- Coinbase: `coinbase-api` (https://github.com/sieblyio/coinbase-api) | Docs: https://docs.siebly.com/coinbase/
+- Kraken: `@siebly/kraken-api` (https://github.com/sieblyio/kraken-api) | Docs: https://docs.siebly.com/kraken/
+- HTX: `@siebly/htx-api` (https://github.com/sieblyio/htx-api) | Docs: https://docs.siebly.com/htx/
