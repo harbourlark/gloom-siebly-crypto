@@ -42,5 +42,14 @@
     "@types/bun": "1.4.2",
     "@types/react": "^19.2.7",
     "typescript": "^5.9.3"
-  }
+  },
+  "keywords": [
+    "hyperliquid api",
+    "hyperliquid sdk",
+    "hyperliquid typescript sdk",
+    "hyperliquid javascript sdk",
+    "binance api",
+    "binance typescript sdk",
+    "crypto exchange api"
+  ]
 }
